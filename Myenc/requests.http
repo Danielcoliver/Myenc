@@ -1,0 +1,18 @@
+### Criar conta
+POST https://localhost:7080/api/account?owner=Daniel&password=1234
+
+
+### Listar contas
+GET https://localhost:7080/api/account
+
+
+### Depositar
+POST https://localhost:7080/api/account/{{ACCOUNT_ID}}/deposit?amount=100
+
+
+### Consultar saldo
+GET https://localhost:7080/api/account/{{ACCOUNT_ID}}/balance?password=1234
+
+
+### Sacar
+POST https://localhost:7080/api/account/{{ACCOUNT_ID}}/withdraw?amount=50&password=1234
